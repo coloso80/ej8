@@ -1,0 +1,186 @@
+/* mobile first */
+:root{
+    --bg-yellow: #FFEB3B;
+    --bg-red: #F44336;
+    --bg-blue: #2196F3;
+    --bg-black: #000000;
+    --bg-white: #FFFFFF;
+}
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--bg-black);
+}
+
+/* CONTENEDOR GRID */
+
+#contenedor{
+    display: grid;
+
+    grid-template-areas: 
+        "rojo1"
+        "rojo2"
+        "azul1"
+        "amarillo1"
+        "bauhaus"
+        "blanco"
+        "azul2"
+        "amarillo2";
+
+    gap: 1em;
+    margin: 1em;
+}
+
+/* BLOQUES */
+
+#rojo1{
+    grid-area: rojo1;
+    background: var(--bg-red);
+    height: 60px;
+}
+
+#rojo2{
+    grid-area: rojo2;
+    background: var(--bg-red);
+    height: 60px;
+}
+
+#azul1{
+    grid-area: azul1;
+    background: var(--bg-blue);
+    height: 60px;
+}
+
+#azul2{
+    grid-area: azul2;
+    background: var(--bg-blue);
+    height: 60px;
+}
+
+#amarillo1{
+    grid-area: amarillo1;
+    background: var(--bg-yellow);
+    height: 60px;
+}
+
+#amarillo2{
+    grid-area: amarillo2;
+    background: var(--bg-yellow);
+    height: 60px;
+}
+
+#blanco{
+    grid-area: blanco;
+    background: var(--bg-white);
+    height: 60px;
+}
+
+/* ARTÍCULO */
+
+#bauhaus{
+    grid-area: bauhaus;
+    background: var(--bg-white);
+    text-align: center;
+    padding: 1em;
+}
+
+#bauhaus h1{
+    font-size: 32px;
+}
+
+#bauhaus p{
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/*para tablets*/
+@media only screen and (min-width: 760px){
+    #contenedor{
+        grid-template-columns : repeat(2,1fr);
+        grid-template-areas:
+            "rojo1 rojo1"
+            "rojo2 rojo2"
+            "azul1 azul1"
+            "amarillo1 amarillo1"
+            "bauhaus bauhaus"
+            "blanco blanco"
+            "azul2 azul2"
+            "amarillo2 amarillo2";
+    }
+}
+ #azul1, #azul2,#blanco1,#amarillo1{
+    height: 100px;
+}
+#rojo1{
+    height: 150px;
+}
+
+#rojo2{
+    height: 500px;
+}
+#amarillo2{
+    height: 334px;
+}
+
+#bauhaus{
+    text-align: left;
+    margin-reight: 20px;
+}
+
+/* DESKTOP */
+
+@media (min-width: 1024px){
+
+    #contenedor{
+
+        width: 80%;
+        margin: 2em auto;
+
+        grid-template-columns: 250px 1fr 250px;
+
+        grid-template-areas:
+            "rojo1 rojo2 azul1"
+            "amarillo1 bauhaus blanco"
+            "azul2 bauhaus amarillo2";
+
+        gap: 1em;
+    }
+
+    #bauhaus{
+        padding: 2em;
+        text-align: left;
+    }
+
+    #bauhaus h1{
+        font-size: 60px;
+    }
+
+    #bauhaus p{
+        font-size: 16px;
+    }
+
+    /* bloques más altos en desktop */
+
+    #rojo1,
+    #rojo2,
+    #azul1,
+    #azul2,
+    #amarillo1,
+    #amarillo2,
+    #blanco{
+        height: 140px;
+    }
+}
+
+
+
+
+
+
+
+
